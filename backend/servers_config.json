@@ -1,0 +1,17 @@
+{
+    "mcpServers": {
+        "WeatherServer": {
+            "command": "python",
+            "args": ["mcp_server.py"],
+            "transport": "stdio"
+        },
+        "time": {
+            "command": "uvx",
+            "args": [
+                "mcp-server-time",
+                "--local-timezone=America/New_York"
+            ],
+            "transport": "stdio"
+        }
+    }
+}
